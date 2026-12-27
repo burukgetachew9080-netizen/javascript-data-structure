@@ -1,0 +1,41 @@
+import { Stack, Queue, LinkedList } from 'javascript-data-structures';
+
+console.log('--- Stack ---');
+const stack = new Stack();
+stack.push(1);
+stack.push(2);
+console.log('Size after adding:', stack.size());
+console.log('Top:', stack.peek());
+console.log('Removed:', stack.pop());
+console.log('Empty?', stack.isEmpty());
+stack.clear();
+console.log('Empty after clear?', stack.isEmpty());
+
+console.log('--- Queue ---');
+const queue = new Queue();
+queue.enqueue('A');
+queue.enqueue('B');
+console.log('Size after adding:', queue.size());
+console.log('Front:', queue.front());
+console.log('Rear:', queue.rear());
+console.log('Removed:', queue.dequeue());
+console.log('Empty?', queue.isEmpty());
+queue.clear();
+console.log('Empty after clear?', queue.isEmpty());
+
+console.log('--- Linked List ---');
+const list = new LinkedList();
+list.append(10);
+list.append(30);
+list.prepend(5);
+list.insertAt(2, 20);
+console.log('Items:', list.toArray());
+console.log('Size:', list.size());
+console.log('Position of 20:', list.find(20));
+console.log('Item at position 1:', list.get(1));
+list.remove(10);
+console.log('After remove(10):', list.toArray());
+list.removeAt(0);
+console.log('After removeAt(0):', list.toArray());
+list.clear();
+console.log('Empty after clear?', list.isEmpty());

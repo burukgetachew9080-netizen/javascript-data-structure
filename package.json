@@ -1,0 +1,16 @@
+{
+  "name": "javascript-data-structures",
+  "version": "1.0.0",
+  "description": "Reusable Stack, Queue and Linked List classes",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "start": "node examples/usage.js",
+    "build:package": "npm pack"
+  },
+  "keywords": ["stack", "queue", "linked-list"],
+  "author": "Soninaf Getachew",
+  "license": "MIT"
+}
